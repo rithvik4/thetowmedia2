@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tow Titans | Premium Towing & Marketing Services</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap');
+        .font-barlow { font-family: 'Barlow', sans-serif; }
+        .font-condensed { font-family: 'Barlow Condensed', sans-serif; }
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #93c5fd 100%);
+        }
+        .btn-glow:hover {
+            box-shadow: 0 0 15px rgba(59, 130, 246, 0.7);
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        .vanta-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; }
+    </style>
+</head>
+<body class="font-barlow bg-gray-50">
+    <!-- Vanta.js Background -->
+    <div id="vanta-bg" class="vanta-bg"></div>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4">
+                    <i data-feather="truck" class="text-blue-600 w-8 h-8"></i>
+                    <span class="font-condensed text-2xl font-bold text-blue-800">TOW TITANS</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="text-blue-800 font-bold border-b-2 border-blue-600">Home</a>
+                    <a href="who-we-are.html" class="text-gray-600 hover:text-blue-800 transition">Who We Are</a>
+                    <a href="what-we-do.html" class="text-gray-600 hover:text-blue-800 transition">What We Do</a>
+                    <a href="marketing-solutions.html" class="text-gray-600 hover:text-blue-800 transition">Marketing Solutions</a>
+                    <a href="resources.html" class="text-gray-600 hover:text-blue-800 transition">Resources</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-blue-800 transition">Contact</a>
+                    <a href="reviews.html" class="text-gray-600 hover:text-blue-800 transition">Reviews</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-gray-600 focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <a href="#" class="block py-2 text-blue-800 font-bold">Home</a>
+                <a href="who-we-are.html" class="block py-2 text-gray-600 hover:text-blue-800">Who We Are</a>
+                <a href="what-we-do.html" class="block py-2 text-gray-600 hover:text-blue-800">What We Do</a>
+                <a href="marketing-solutions.html" class="block py-2 text-gray-600 hover:text-blue-800">Marketing Solutions</a>
+                <a href="resources.html" class="block py-2 text-gray-600 hover:text-blue-800">Resources</a>
+                <a href="contact.html" class="block py-2 text-gray-600 hover:text-blue-800">Contact</a>
+                <a href="reviews.html" class="block py-2 text-gray-600 hover:text-blue-800">Reviews</a>
+                <a href="let-us-hook-you-up.html" class="block mt-2 py-2 px-4 bg-blue-600 text-white rounded-lg text-center">Let Us Hook You Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden">
+        <div class="hero-video-container">
+            <video autoplay muted loop class="w-full h-full object-cover absolute inset-0 z-0">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-tow-truck-driving-on-the-road-12390-large.mp4" type="video/mp4">
+            </video>
+            <div class="absolute inset-0 bg-black bg-opacity-50 z-10"></div>
+            <div class="relative z-20 py-32 text-center container mx-auto px-6">
+                <h1 class="font-condensed text-4xl md:text-6xl font-bold mb-6 text-white animate__animated animate__fadeInDown">
+                    <span class="text-yellow-300">24/7 TOWING</span> & ROADSIDE ASSISTANCE
+                </h1>
+                <p class="text-lg md:text-xl max-w-2xl mx-auto mb-10 text-white animate__animated animate__fadeIn animate__delay-1s">
+                    Fast, reliable service for all your towing needs - anytime, anywhere
+                </p>
+                <div class="flex flex-col md:flex-row justify-center gap-4 animate__animated animate__fadeIn animate__delay-2s">
+                    <a href="tel:+15551234567" class="inline-flex items-center justify-center bg-white text-blue-800 px-8 py-4 rounded-lg font-bold hover:bg-gray-100 transition text-lg">
+                        <i data-feather="phone" class="mr-2"></i> Emergency Call: (555) 123-4567
+                    </a>
+                    <a href="what-we-do.html" class="inline-flex items-center justify-center bg-yellow-400 text-blue-900 px-8 py-4 rounded-lg font-bold hover:bg-yellow-300 transition btn-glow text-lg">
+                        <i data-feather="tool" class="mr-2"></i> Our Services
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 flex justify-center z-20 pb-8 animate__animated animate__fadeIn animate__delay-3s">
+            <a href="#services" class="text-white animate-bounce">
+                <i data-feather="chevron-down" class="w-12 h-12"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Emergency Banner -->
+    <section class="bg-red-600 text-white py-4">
+        <div class="container mx-auto px-6 text-center font-bold">
+            <div class="flex items-center justify-center">
+                <i data-feather="alert-circle" class="w-6 h-6 mr-2 animate-pulse"></i>
+                <span>24/7 EMERGENCY TOWING - CALL NOW: (555) 123-4567</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="p-6 stats-item" data-count="98">
+                    <h3 class="font-condensed text-5xl font-bold text-blue-800 mb-2">0%</h3>
+                    <p class="text-gray-600">Customer Satisfaction</p>
+                </div>
+                <div class="p-6 stats-item" data-count="15">
+                    <h3 class="font-condensed text-5xl font-bold text-blue-800 mb-2">0</h3>
+                    <p class="text-gray-600">Minute Response Time</p>
+                </div>
+                <div class="p-6 stats-item" data-count="5000">
+                    <h3 class="font-condensed text-5xl font-bold text-blue-800 mb-2">0+</h3>
+                    <p class="text-gray-600">Vehicles Towed Annually</p>
+                </div>
+                <div class="p-6 stats-item" data-count="24">
+                    <h3 class="font-condensed text-5xl font-bold text-blue-800 mb-2">0/7</h3>
+                    <p class="text-gray-600">Service Availability</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-condensed text-3xl md:text-4xl font-bold text-blue-800 mb-4">
+                    OUR <span class="text-yellow-500">TOWING</span> SERVICES
+                </h2>
+                <div class="w-20 h-1 bg-yellow-400 mx-auto"></div>
+                <p class="max-w-2xl mx-auto text-gray-600 mt-4">
+                    Fast, professional towing and roadside assistance when you need it most
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden service-card transition duration-300">
+                    <div class="h-48 bg-blue-600 flex items-center justify-center">
+                        <img src="http://static.photos/automotive/640x360/1" alt="Emergency Towing" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-condensed text-xl font-bold text-blue-800 mb-3">Emergency Towing</h3>
+                        <p class="text-gray-600 mb-4">
+                            Fast response 24/7 for accidents, breakdowns, and illegal parking tows. We're there when you need us.
+                        </p>
+                        <a href="what-we-do.html#towing" class="text-blue-600 font-semibold flex items-center hover:text-blue-800">
+                            Learn more <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden service-card transition duration-300">
+                    <div class="h-48 bg-blue-700 flex items-center justify-center">
+                        <img src="http://static.photos/automotive/640x360/2" alt="Roadside Assistance" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-condensed text-xl font-bold text-blue-800 mb-3">Roadside Assistance</h3>
+                        <p class="text-gray-600 mb-4">
+                            Jump starts, tire changes, fuel delivery, and lockout services to get you moving again fast.
+                        </p>
+                        <a href="what-we-do.html#repairs" class="text-blue-600 font-semibold flex items-center hover:text-blue-800">
+                            Learn more <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden service-card transition duration-300">
+                    <div class="h-48 bg-blue-800 flex items-center justify-center">
+                        <img src="http://static.photos/automotive/640x360/3" alt="Heavy Duty Towing" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-condensed text-xl font-bold text-blue-800 mb-3">Heavy Duty Towing</h3>
+                        <p class="text-gray-600 mb-4">
+                            Specialized equipment for trucks, buses, RVs, and other large vehicles that need extra-capacity towing.
+                        </p>
+                        <a href="what-we-do.html#heavy-duty" class="text-blue-600 font-semibold flex items-center hover:text-blue-800">
+                            Learn more <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-condensed text-3xl md:text-4xl font-bold text-blue-800 mb-4">
+                    WHY CHOOSE <span class="text-yellow-500">TOW TITANS</span>
+                </h2>
+                <div class="w-20 h-1 bg-yellow-400 mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-6">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="clock" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-xl text-blue-800 mb-3">Fast Response</h3>
+                    <p class="text-gray-600">
+                        Average 15-minute response time - we know every minute counts when you're stranded
+                    </p>
+                </div>
+                
+                <div class="text-center p-6">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="shield" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-xl text-blue-800 mb-3">Fully Insured</h3>
+                    <p class="text-gray-600">
+                        $2 million in liability coverage for your peace of mind during transport
+                    </p>
+                </div>
+                
+                <div class="text-center p-6">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="star" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-xl text-blue-800 mb-3">Certified Technicians</h3>
+                    <p class="text-gray-600">
+                        Our drivers are trained and certified to handle any towing situation professionally
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-blue-800 text-white relative overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="http://static.photos/automotive/1200x630/10" alt="Tow Truck" class="w-full h-full object-cover opacity-10">
+        </div>
+        <div class="relative z-10 container mx-auto px-6 text-center">
+            <h2 class="font-condensed text-4xl md:text-5xl font-bold mb-6">
+                NEED A <span class="text-yellow-300">TOW</span> RIGHT NOW?
+            </h2>
+            <p class="text-xl max-w-3xl mx-auto mb-10">
+                Our dispatchers are standing by 24/7 to send help to your location immediately
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-6">
+                <a href="tel:+15551234567" class="inline-flex items-center justify-center bg-yellow-400 text-blue-900 px-8 py-4 rounded-lg font-bold hover:bg-yellow-300 transition btn-glow text-lg">
+                    <i data-feather="phone" class="mr-2"></i> Call Now: (555) 123-4567
+                </a>
+                <a href="contact.html" class="inline-flex items-center justify-center bg-white text-blue-800 px-8 py-4 rounded-lg font-bold hover:bg-gray-100 transition text-lg">
+                    <i data-feather="map-pin" class="mr-2"></i> Get Directions
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <i data-feather="truck" class="text-yellow-400 w-8 h-8 mr-2"></i>
+                        <span class="font-condensed text-2xl font-bold">TOW TITANS</span>
+                    </div>
+                    <p class="mb-4">
+                        Your trusted partner for towing services and towing business marketing solutions.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-white hover:text-yellow-400 transition">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-yellow-400 transition">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-yellow-400 transition">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-yellow-400 transition">
+                            <i data-feather="linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-condensed text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="who-we-are.html" class="hover:text-yellow-400 transition">Who We Are</a></li>
+                        <li><a href="what-we-do.html" class="hover:text-yellow-400 transition">What We Do</a></li>
+                        <li><a href="resources.html" class="hover:text-yellow-400 transition">Resources</a></li>
+                        <li><a href="contact.html" class="hover:text-yellow-400 transition">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-condensed text-lg font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-start">
+                            <i data-feather="map-pin" class="mr-2 mt-1 w-4 h-4"></i>
+                            <span>123 Towing Way, Roadside City, RC 98765</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="mr-2 w-4 h-4"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="mail" class="mr-2 w-4 h-4"></i>
+                            <span>help@towtitans.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-blue-800 mt-12 pt-8 text-center text-sm">
+                <p>© 2023 Tow Titans. All rights reserved. | <a href="#" class="hover:text-yellow-400 transition">Privacy Policy</a> | <a href="#" class="hover:text-yellow-400 transition">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.js"></script>
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        // Initialize feather icons
+        feather.replace();
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        // Animate stats counters
+        function animateCounters() {
+            const counters = document.querySelectorAll('.stats-item');
+            const speed = 200;
+            
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-count');
+                const count = +counter.querySelector('h3').innerText;
+                const increment = target / speed;
+                
+                if(count < target) {
+                    counter.querySelector('h3').innerText = Math.ceil(count + increment);
+                    setTimeout(animateCounters, 1);
+                } else {
+                    counter.querySelector('h3').innerText = target;
+                }
+            });
+        }
+        // Intersection Observer for animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    if(entry.target.classList.contains('stats-item')) {
+                        animateCounters();
+                    }
+                    entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.service-card, .stats-item').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

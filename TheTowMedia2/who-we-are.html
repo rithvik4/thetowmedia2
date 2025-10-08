@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Who We Are | Tow Titans</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap');
+        .font-barlow { font-family: 'Barlow', sans-serif; }
+        .font-condensed { font-family: 'Barlow Condensed', sans-serif; }
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #93c5fd 100%);
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -30px;
+            top: 0;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: #3b82f6;
+            border: 4px solid #93c5fd;
+        }
+    </style>
+</head>
+<body class="font-barlow bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4">
+                    <i data-feather="truck" class="text-blue-600 w-8 h-8"></i>
+                    <span class="font-condensed text-2xl font-bold text-blue-800">TOW TITANS</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-blue-800 transition">Home</a>
+                    <a href="#" class="text-blue-800 font-bold border-b-2 border-blue-600">Who We Are</a>
+                    <a href="what-we-do.html" class="text-gray-600 hover:text-blue-800 transition">What We Do</a>
+                    <a href="resources.html" class="text-gray-600 hover:text-blue-800 transition">Resources</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-blue-800 transition">Contact</a>
+                    <a href="reviews.html" class="text-gray-600 hover:text-blue-800 transition">Reviews</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-gray-600 focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <a href="index.html" class="block py-2 text-gray-600 hover:text-blue-800">Home</a>
+                <a href="#" class="block py-2 text-blue-800 font-bold">Who We Are</a>
+                <a href="what-we-do.html" class="block py-2 text-gray-600 hover:text-blue-800">What We Do</a>
+                <a href="resources.html" class="block py-2 text-gray-600 hover:text-blue-800">Resources</a>
+                <a href="contact.html" class="block py-2 text-gray-600 hover:text-blue-800">Contact</a>
+                <a href="reviews.html" class="block py-2 text-gray-600 hover:text-blue-800">Reviews</a>
+                <a href="let-us-hook-you-up.html" class="block mt-2 py-2 px-4 bg-blue-600 text-white rounded-lg text-center">Let Us Hook You Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-20 md:py-28">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="font-condensed text-4xl md:text-5xl font-bold mb-6">
+                THE <span class="text-yellow-300">TOW TITANS</span> STORY
+            </h1>
+            <p class="text-lg md:text-xl max-w-3xl mx-auto">
+                From humble beginnings to becoming the most trusted name in towing and roadside assistance.
+            </p>
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 mb-10 lg:mb-0 lg:pr-10">
+                    <img src="http://static.photos/automotive/1024x576/5" alt="Tow Titans Team" class="rounded-lg shadow-xl">
+                </div>
+                <div class="lg:w-1/2">
+                    <h2 class="font-condensed text-3xl md:text-4xl font-bold text-blue-800 mb-6">
+                        MORE THAN JUST A TOWING COMPANY
+                    </h2>
+                    <p class="text-gray-600 mb-6">
+                        Founded in 2008 with just one tow truck, Tow Titans has grown into a multi-service powerhouse serving the entire region. What started as a simple idea - to provide reliable, honest towing services - has blossomed into a full-service operation that includes roadside assistance, vehicle repairs, and marketing services for other towing companies.
+                    </p>
+                    <p class="text-gray-600 mb-6">
+                        Our founder, Mike "The Hook" Johnson, spent 15 years working for other towing companies before realizing he could do it better - with more integrity, better service, and fairer pricing. Today, that vision lives on through our team of certified professionals who treat every customer like family.
+                    </p>
+                    <div class="bg-blue-50 p-6 rounded-lg border-l-4 border-blue-600">
+                        <i data-feather="award" class="text-blue-600 w-6 h-6 mb-2"></i>
+                        <h3 class="font-bold text-blue-800 mb-2">Our Mission</h3>
+                        <p class="text-gray-700">
+                            To provide exceptional towing and roadside services with integrity, while helping other towing businesses thrive through our marketing expertise.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-condensed text-3xl md:text-4xl font-bold text-blue-800 mb-4">
+                    OUR <span class="text-yellow-500">JOURNEY</span>
+                </h2>
+                <div class="w-20 h-1 bg-yellow-400 mx-auto"></div>
+            </div>
+
+            <div class="relative max-w-3xl mx-auto">
+                <!-- Timeline line -->
+                <div class="absolute left-4 md:left-1/2 h-full w-0.5 bg-blue-200 transform -translate-x-1/2"></div>
+                
+                <!-- Timeline Item 1 -->
+                <div class="relative pl-10 md:pl-0 md:pr-10 mb-16">
+                    <div class="md:text-right mb-4">
+                        <h3 class="font-condensed text-xl font-bold text-blue-800">2008</h3>
+                        <p class="text-gray-600">Founded with one truck</p>
+                    </div>
+                    <div class="md:ml-16 bg-white p-6 rounded-lg shadow-md relative timeline-item">
+                        <h4 class="font-bold text-lg text-blue-800 mb-2">Humble Beginnings</h4>
+                        <p class="text-gray-600">
+                            Mike Johnson starts Tow Titans with a single used tow truck, operating out of a small garage. First month revenue: $2,300.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="relative pl-10 md:pl-0 md:pr-10 mb-16">
+                    <div class="md:text-left md:ml-16 mb-4">
+                        <h3 class="font-condensed text-xl font-bold text-blue-800">2012</h3>
+                        <p class="text-gray-600">Expansion</p>
+                    </div>
+                    <div class="md:mr-16 bg-white p-6 rounded-lg shadow-md relative timeline-item">
+                        <h4 class="font-bold text-lg text-blue-800 mb-2">Fleet Grows to 5 Trucks</h4>
+                        <p class="text-gray-600">
+                            After four years of steady growth, Tow Titans expands to five trucks and moves to a larger facility. Begins offering 24/7 service.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="relative pl-10 md:pl-0 md:pr-10 mb-16">
+                    <div class="md:text-right mb-4">
+                        <h3 class="font-condensed text-xl font-bold text-blue-800">2015</h3>
+                        <p class="text-gray-600">New Services</p>
+                    </div>
+                    <div class="md:ml-16 bg-white p-6 rounded-lg shadow-md relative timeline-item">
+                        <h4 class="font-bold text-lg text-blue-800 mb-2">Roadside Assistance Added</h4>
+                        <p class="text-gray-600">
+                            Tow Titans launches comprehensive roadside assistance program, including tire changes, jump starts, and lockout service.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 4 -->
+                <div class="relative pl-10 md:pl-0 md:pr-10 mb-16">
+                    <div class="md:text-left md:ml-16 mb-4">
+                        <h3 class="font-condensed text-xl font-bold text-blue-800">2019</h3>
+                        <p class="text-gray-600">New Division</p>
+                    </div>
+                    <div class="md:mr-16 bg-white p-6 rounded-lg shadow-md relative timeline-item">
+                        <h4 class="font-bold text-lg text-blue-800 mb-2">Marketing Services Launch</h4>
+                        <p class="text-gray-600">
+                            Capitalizing on their own marketing success, Tow Titans begins offering marketing services to other towing companies.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 5 -->
+                <div class="relative pl-10 md:pl-0 md:pr-10">
+                    <div class="md:text-right mb-4">
+                        <h3 class="font-condensed text-xl font-bold text-blue-800">2023</h3>
+                        <p class="text-gray-600">Today</p>
+                    </div>
+                    <div class="md:ml-16 bg-white p-6 rounded-lg shadow-md relative timeline-item">
+                        <h4 class="font-bold text-lg text-blue-800 mb-2">Regional Leader</h4>
+                        <p class="text-gray-600">
+                            Now with 25 trucks, two service centers, and a marketing team serving clients nationwide, Tow Titans continues to set the industry standard.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-condensed text-3xl md:text-4xl font-bold text-blue-800 mb-4">
+                    MEET THE <span class="text-yellow-500">TITANS</span>
+                </h2>
+                <div class="w-20 h-1 bg-yellow-400 mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Team Member 1 -->
+                <div class="bg-gray-50 rounded-lg overflow-hidden">
+                    <img src="http://static.photos/people/640x360/1" alt="Mike Johnson" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl text-blue-800 mb-1">Mike "The Hook" Johnson</h3>
+                        <p class="text-yellow-600 font-semibold mb-4">Founder & CEO</p>
+                        <p class="text-gray-600">
+                            With over 25 years in the towing industry, Mike's vision and leadership drive Tow Titans forward.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="bg-gray-50 rounded-lg overflow-hidden">
+                    <img src="http://static.photos/people/640x360/2" alt="Sarah Chen" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl text-blue-800 mb-1">Sarah Chen</h3>
+                        <p class="text-yellow-600 font-semibold mb-4">Operations Manager</p>
+                        <p class="text-gray-600">
+                            Keeps our fleet running smoothly and ensures every customer receives top-notch service.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="bg-gray-50 rounded-lg overflow-hidden">
+                    <img src="http://static.photos/people/640x360/3" alt="Carlos Mendez" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl text-blue-800 mb-1">Carlos Mendez</h3>
+                        <p class="text-yellow-600 font-semibold mb-4">Marketing Director</p>
+                        <p class="text-gray-600">
+                            Digital marketing expert who helps both our company and clients get more leads.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-condensed text-3xl md:text-4xl font-bold text-blue-800 mb-4">
+                    OUR <span class="text-yellow-500">CORE VALUES</span>
+                </h2>
+                <div class="w-20 h-1 bg-yellow-400 mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Value 1 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm text-center">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="heart" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-xl text-blue-800 mb-3">Integrity</h3>
+                    <p class="text-gray-600">
+                        We do what's right, not what's easy. Honest pricing, transparent service, and ethical business practices.
+                    </p>
+                </div>
+
+                <!-- Value 2 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm text-center">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="clock" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-xl text-blue-800 mb-3">Reliability</h3>
+                    <p class="text-gray-600">
+                        When you call, we answer. When we say we'll be there, we mean it. Your emergency is our priority.
+                    </p>
+                </div>
+
+                <!-- Value 3 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm text-center">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="users" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-xl text-blue-800 mb-3">Community</h3>
+                    <p class="text-gray-600">
+                        We're not just a business - we're your neighbors. We support local causes and help others in the industry succeed.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-blue-800 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="font-condensed text-3xl md:text-4xl font-bold mb-6">
+                JOIN THE <span class="text-yellow-300">TOW TITANS</span> FAMILY
+            </h2>
+            <p class="text-lg max-w-2xl mx-auto mb-10">
+                Whether you need our services or want to grow your towing business, we'd love to connect.
+            </p>
+            <div class="space-x-4">
+                <a href="contact.html" class="inline-flex items-center bg-white text-blue-800 px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition">
+                    <i data-feather="mail" class="mr-2"></i> Contact Us
+                </a>
+                <a href="let-us-hook-you-up.html" class="inline-flex items-center bg-yellow-400 text-blue-900 px-8 py-3 rounded-lg font-bold hover:bg-yellow-300 transition">
+                    <i data-feather="link" class="mr-2"></i> Get Hooked Up
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <i data-feather="truck" class="text-yellow-400 w-8 h-8 mr-2"></i>
+                        <span class="font-condensed text-2xl font-bold">TOW TITANS</span>
+                    </div>
+                    <p class="mb-4">
+                        Your trusted partner for towing services and towing business marketing solutions.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-white hover:text-yellow-400 transition">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-yellow-400 transition">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-yellow-400 transition">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-yellow-400 transition">
+                            <i data-feather="linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-condensed text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-yellow-400 transition">Who We Are</a></li>
+                        <li><a href="what-we-do.html" class="hover:text-yellow-400 transition">What We Do</a></li>
+                        <li><a href="resources.html" class="hover:text-yellow-400 transition">Resources</a></li>
+                        <li><a href="contact.html" class="hover:text-yellow-400 transition">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-condensed text-lg font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-start">
+                            <i data-feather="map-pin" class="mr-2 mt-1 w-4 h-4"></i>
+                            <span>123 Towing Way, Roadside City, RC 98765</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="mr-2 w-4 h-4"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="mail" class="mr-2 w-4 h-4"></i>
+                            <span>help@towtitans.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-blue-800 mt-12 pt-8 text-center text-sm">
+                <p>© 2023 Tow Titans. All rights reserved. | <a href="#" class="hover:text-yellow-400 transition">Privacy Policy</a> | <a href="#" class="hover:text-yellow-400 transition">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        // Initialize feather icons
+        feather.replace();
+    </script>
+</body>
+</html>

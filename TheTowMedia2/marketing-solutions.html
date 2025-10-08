@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Solutions | Tow Titans</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap');
+        .font-barlow { font-family: 'Barlow', sans-serif; }
+        .font-condensed { font-family: 'Barlow Condensed', sans-serif; }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px rgba(0, 0, 0, 0.1);
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+        .feature-card:hover .feature-icon {
+            transform: rotateY(180deg);
+        }
+    </style>
+</head>
+<body class="font-barlow bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4">
+                    <i data-feather="truck" class="text-blue-600 w-8 h-8"></i>
+                    <span class="font-condensed text-2xl font-bold text-blue-800">TOW TITANS</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-blue-800 transition">Home</a>
+                    <a href="who-we-are.html" class="text-gray-600 hover:text-blue-800 transition">Who We Are</a>
+                    <a href="what-we-do.html" class="text-gray-600 hover:text-blue-800 transition">What We Do</a>
+                    <a href="marketing-solutions.html" class="text-blue-800 font-bold border-b-2 border-blue-600">Marketing Solutions</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-blue-800 transition">Contact</a>
+                    <a href="reviews.html" class="text-gray-600 hover:text-blue-800 transition">Reviews</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-gray-600 focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <a href="index.html" class="block py-2 text-gray-600 hover:text-blue-800">Home</a>
+                <a href="who-we-are.html" class="block py-2 text-gray-600 hover:text-blue-800">Who We Are</a>
+                <a href="what-we-do.html" class="block py-2 text-gray-600 hover:text-blue-800">What We Do</a>
+                <a href="marketing-solutions.html" class="block py-2 text-blue-800 font-bold">Marketing Solutions</a>
+                <a href="contact.html" class="block py-2 text-gray-600 hover:text-blue-800">Contact</a>
+                <a href="reviews.html" class="block py-2 text-gray-600 hover:text-blue-800">Reviews</a>
+                <a href="let-us-hook-you-up.html" class="block mt-2 py-2 px-4 bg-blue-600 text-white rounded-lg text-center">Let Us Hook You Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative gradient-bg text-white py-28">
+        <div class="absolute inset-0">
+            <img src="http://static.photos/technology/1200x630/7" alt="Digital Marketing" class="w-full h-full object-cover opacity-20">
+        </div>
+        <div class="relative z-10 container mx-auto px-6 text-center">
+            <h1 class="font-condensed text-4xl md:text-6xl font-bold mb-6 animate__animated animate__fadeInDown">
+                TOWING MARKETING <span class="text-yellow-300">SOLUTIONS</span>
+            </h1>
+            <p class="text-xl max-w-3xl mx-auto mb-10 animate__animated animate__fadeIn animate__delay-1s">
+                Our proprietary marketing system delivers exclusive leads that your competitors aren't getting
+            </p>
+            <a href="#solutions" class="inline-flex items-center bg-yellow-400 text-blue-900 px-8 py-4 rounded-lg font-bold hover:bg-yellow-300 transition animate__animated animate__fadeIn animate__delay-2s">
+                <i data-feather="arrow-down" class="mr-2"></i> Explore Solutions
+            </a>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-condensed text-3xl md:text-4xl font-bold text-blue-800 mb-4">
+                    OUR <span class="text-yellow-500">PROVEN</span> MARKETING SYSTEM
+                </h2>
+                <div class="w-20 h-1 bg-yellow-400 mx-auto"></div>
+                <p class="max-w-2xl mx-auto text-gray-600 mt-4">
+                    We've helped hundreds of towing companies dominate their local markets
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Solution 1 -->
+                <div class="bg-gray-50 rounded-xl shadow-lg overflow-hidden service-card transition duration-500 hover:shadow-xl">
+                    <div class="h-48 bg-blue-600 flex items-center justify-center">
+                        <img src="http://static.photos/technology/640x360/1" alt="SEO Services" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-8">
+                        <div class="feature-icon bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 transition duration-500">
+                            <i data-feather="search" class="text-blue-600 w-8 h-8"></i>
+                        </div>
+                        <h3 class="font-condensed text-2xl font-bold text-blue-800 mb-4 text-center">Search Engine Domination</h3>
+                        <ul class="space-y-3 text-gray-600">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-2 mt-1 flex-shrink-0"></i>
+                                <span>First page Google rankings for "towing near me"</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-2 mt-1 flex-shrink-0"></i>
+                                <span>Local SEO optimization</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-2 mt-1 flex-shrink-0"></i>
+                                <span>Google My Business management</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-2 mt-1 flex-shrink-0"></i>
+                                <span>Review generation system</span>
+                            </li>
+                        </ul>
+                        <div class="mt-8 text-center">
+                            <a href="#" class="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg font-bold hover:bg-blue-700 transition">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Solution 2 -->
+                <div class="bg-gray-50 rounded-xl shadow-lg overflow-hidden service-card transition duration-500 hover:shadow-xl">
+                    <div class="h-48 bg-blue-700 flex items-center justify-center">
+                        <img src="http://static.photos/technology/640x360/2" alt="PPC Advertising" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-8">
+                        <div class="feature-icon bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 transition duration-500">
+                            <i data-feather="dollar-sign" class="text-blue-600 w-8 h-8"></i>
+                        </div>
+                        <h3 class="font-condensed text-2xl font-bold text-blue-800 mb-4 text-center">Pay-Per-Click Advertising</h3>
+                        <ul class="space-y-3 text-gray-600">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-2 mt-1 flex-shrink-0"></i>
+                                <span>Google Ads management</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-2 mt-1 flex-shrink-0"></i>
+                                <span>Facebook/Instagram ads</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-2 mt-1 flex-shrink-0"></i>
+                                <span>Exclusive territory protection</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-2 mt-1 flex-shrink-0"></i>
+                                <span>Call tracking & analytics</span>
+                            </li>
+                        </ul>
+                        <div class="mt-8 text-center">
+                            <a href="#" class="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg font-bold hover:bg-blue-700 transition">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Solution 3 -->
+                <div class="bg-gray-50 rounded-xl shadow-lg overflow-hidden service-card transition duration-500 hover:shadow-xl">
+                    <div class="h-48 bg-blue-800 flex items-center justify-center">
+                        <img src="http://static.photos/technology/640x360/3" alt="Digital Marketing" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-8">
+                        <div class="feature-icon bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 transition duration-500">
+                            <i data-feather="smartphone" class="text-blue-600 w-8 h-8"></i>
+                        </div>
+                        <h3 class="font-condensed text-2xl font-bold text-blue-800 mb-4 text-center">Digital Marketing Suite</h3>
+                        <ul class="space-y-3 text-gray-600">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-2 mt-1 flex-shrink-0"></i>
+                                <span>Custom responsive website</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-2 mt-1 flex-shrink-0"></i>
+                                <span>24/7 call answering service</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-2 mt-1 flex-shrink-0"></i>
+                                <span>SMS text marketing</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-2 mt-1 flex-shrink-0"></i>
+                                <span>Reputation management</span>
+                            </li>
+                        </ul>
+                        <div class="mt-8 text-center">
+                            <a href="#" class="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg font-bold hover:bg-blue-700 transition">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 mb-10 lg:mb-0 lg:pr-10 animate__animated animate__fadeInLeft">
+                    <img src="http://static.photos/office/1024x576/5" alt="Marketing Results" class="rounded-lg shadow-xl">
+                </div>
+                <div class="lg:w-1/2 animate__animated animate__fadeInRight">
+                    <h2 class="font-condensed text-3xl md:text-4xl font-bold text-blue-800 mb-6">
+                        REAL <span class="text-yellow-500">RESULTS</span> FOR OUR CLIENTS
+                    </h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-yellow-400 rounded-full p-3 mr-4">
+                                <i data-feather="trending-up" class="text-blue-900 w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-xl text-blue-800 mb-2">300% More Calls</h3>
+                                <p class="text-gray-600">
+                                    Average increase in calls within the first 90 days for our clients
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-yellow-400 rounded-full p-3 mr-4">
+                                <i data-feather="dollar-sign" class="text-blue-900 w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-xl text-blue-800 mb-2">5-10X ROI</h3>
+                                <p class="text-gray-600">
+                                    Clients typically see a 5-10x return on their marketing investment
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-yellow-400 rounded-full p-3 mr-4">
+                                <i data-feather="clock" class="text-blue-900 w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-xl text-blue-800 mb-2">24/7 Support</h3>
+                                <p class="text-gray-600">
+                                    Dedicated account manager and 24/7 support for all our clients
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <a href="let-us-hook-you-up.html" class="inline-flex items-center bg-yellow-400 text-blue-900 px-8 py-4 rounded-lg font-bold hover:bg-yellow-300 transition">
+                            <i data-feather="link" class="mr-2"></i> Get Started Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-condensed text-3xl md:text-4xl font-bold text-blue-800 mb-4">
+                    WHAT OUR <span class="text-yellow-500">CLIENTS</span> SAY
+                </h2>
+                <div class="w-20 h-1 bg-yellow-400 mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-50 p-8 rounded-lg">
+                    <div class="flex items-center mb-6">
+                        <img src="http://static.photos/people/200x200/1" alt="Client" class="w-16 h-16 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold text-blue-800">Mike Johnson</h4>
+                            <p class="text-gray-600">Johnson Towing</p>
+                        </div>
+                    </div>
+                    <div class="text-yellow-400 mb-4">
+                        <i data-feather="star" class="w-5 h-5 inline-block"></i>
+                        <i data-feather="star" class="w-5 h-5 inline-block"></i>
+                        <i data-feather="star" class="w-5 h-5 inline-block"></i>
+                        <i data-feather="star" class="w-5 h-5 inline-block"></i>
+                        <i data-feather="star" class="w-5 h-5 inline-block"></i>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "Within 30 days of working with Tow Titans, my call volume tripled. Their marketing system is a complete game changer for towing companies."
+                    </p>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-50 p-8 rounded-lg">
+                    <div class="flex items-center mb-6">
+                        <img src="http://static.photos/people/200x200/2" alt="Client" class="w-16 h-16 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold text-blue-800">Sarah Williams</h4>
+                            <p class="text-gray-600">All City Towing</p>
+                        </div>
+                    </div>
+                    <div class="text-yellow-400 mb-4">
+                        <i data-feather="star" class="w-5 h-5 inline-block"></i>
+                        <i data-feather="star" class="w-5 h-5 inline-block"></i>
+                        <i data-feather="star" class="w-5 h-5 inline-block"></i>
+                        <i data-feather="star" class="w-5 h-5 inline-block"></i>
+                        <i data-feather="star" class="w-5 h-5 inline-block"></i>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "I've tried other marketing companies but none delivered results like Tow Titans. They understand the towing industry like no one else."
+                    </p>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-gray-50 p-8 rounded-lg">
+                    <div class="flex items-center mb-6">
+                        <img src="http://static.photos/people/200x200/3" alt="Client" class="w-16 h-16 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold text-blue-800">Carlos Mendez</h4>
+                            <p class="text-gray-600">Mendez Recovery</p>
+                        </div>
+                    </div>
+                    <div class="text-yellow-400 mb-4">
+                        <i data-feather="star" class="w-5 h-5 inline-block"></i>
+                        <i data-feather="star" class="w-5 h-5 inline-block"></i>
+                        <i data-feather="star" class="w-5 h-5 inline-block"></i>
+                        <i data-feather="star" class="w-5 h-5 inline-block"></i>
+                        <i data-feather="star" class="w-5 h-5 inline-block"></i>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "The exclusive leads we get from Tow Titans have helped us grow our revenue by over 200% in just 6 months. Worth every penny!"
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-blue-800 text-white relative overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="http://static.photos/automotive/1200x630/12" alt="Tow Truck" class="w-full h-full object-cover opacity-10">
+        </div>
+        <div class="relative z-10 container mx-auto px-6 text-center">
+            <h2 class="font-condensed text-4xl md:text-5xl font-bold mb-6">
+                READY TO <span class="text-yellow-300">DOMINATE</span> YOUR MARKET?
+            </h2>
+            <p class="text-xl max-w-3xl mx-auto mb-10">
+                Get exclusive leads that your competitors aren't getting with our proprietary marketing system
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-6">
+                <a href="let-us-hook-you-up.html" class="inline-flex items-center justify-center bg-yellow-400 text-blue-900 px-8 py-4 rounded-lg font-bold hover:bg-yellow-300 transition btn-glow text-lg">
+                    <i data-feather="link" class="mr-2"></i> Get Hooked Up
+                </a>
+                <a href="tel:+15551234567" class="inline-flex items-center justify-center bg-white text-blue-800 px-8 py-4 rounded-lg font-bold hover:bg-gray-100 transition text-lg">
+                    <i data-feather="phone" class="mr-2"></i> Call Now: (555) 123-4567
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <i data-feather="truck" class="text-yellow-400 w-8 h-8 mr-2"></i>
+                        <span class="font-condensed text-2xl font-bold">TOW TITANS</span>
+                    </div>
+                    <p class="mb-4">
+                        The leading marketing agency for towing companies nationwide.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-white hover:text-yellow-400 transition">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-yellow-400 transition">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-yellow-400 transition">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-yellow-400 transition">
+                            <i data-feather="linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-condensed text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-yellow-400 transition">Home</a></li>
+                        <li><a href="who-we-are.html" class="hover:text-yellow-400 transition">Who We Are</a></li>
+                        <li><a href="marketing-solutions.html" class="hover:text-yellow-400 transition">Marketing Solutions</a></li>
+                        <li><a href="contact.html" class="hover:text-yellow-400 transition">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-condensed text-lg font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-start">
+                            <i data-feather="map-pin" class="mr-2 mt-1 w-4 h-4"></i>
+                            <span>123 Towing Way, Roadside City, RC 98765</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="mr-2 w-4 h-4"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="mail" class="mr-2 w-4 h-4"></i>
+                            <span>marketing@towtitans.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-blue-800 mt-12 pt-8 text-center text-sm">
+                <p>© 2023 Tow Titans. All rights reserved. | <a href="#" class="hover:text-yellow-400 transition">Privacy Policy</a> | <a href="#" class="hover:text-yellow-400 transition">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        // Initialize feather icons
+        feather.replace();
+        // Animate stats counters
+        function animateCounters() {
+            const counters = document.querySelectorAll('.stats-item');
+            const speed = 200;
+            
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-count');
+                const count = +counter.querySelector('h3').innerText;
+                const increment = target / speed;
+                
+                if(count < target) {
+                    counter.querySelector('h3').innerText = Math.ceil(count + increment);
+                    setTimeout(animateCounters, 1);
+                } else {
+                    counter.querySelector('h3').innerText = target;
+                }
+            });
+        }
+        // Intersection Observer for animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    if(entry.target.classList.contains('stats-item')) {
+                        animateCounters();
+                    }
+                    entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.service-card, .feature-card, .stats-item').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
